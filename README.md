@@ -2,10 +2,6 @@
 This repository documents my structured learning and practical implementation of Linear Regression, including simple and multiple regression, model assumptions, coefficient interpretation, and evaluation metrics such as R², MSE, and RMSE using Python-based Jupyter notebooks.
 
 
-
-
-# Linear Regression for Data Analysis
-
 This repository documents my structured learning and hands-on training in **Linear Regression**, one of the most fundamental techniques in data analysis and predictive modeling. The notebooks focus on understanding regression theory and implementing models using **Python (Jupyter Notebooks)** with practical examples.
 
 ---
